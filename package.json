@@ -8,6 +8,6 @@
     "test": "node --test",
     "build": "echo 'Build step: validating source files...' && node -e \"require('./src/index.js'); console.log('Build OK');\" "
   },
-  "author": "DecodeLabs Intern",
+  "author": "Muhammad Farhan (Intern)",
   "license": "MIT"
 }

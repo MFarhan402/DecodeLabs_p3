@@ -133,4 +133,4 @@ Tests are written using **Node.js built-in test runner** (no extra packages need
 
 ## 👨‍💻 Author
 
-**DecodeLabs Intern** | Batch 2026
+**Muhammad Farhan** | Intern | Batch 2026
