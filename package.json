@@ -1,0 +1,13 @@
+{
+  "name": "decodelabs-p3-cicd",
+  "version": "1.0.0",
+  "description": "DecodeLabs Project 3 - CI/CD Pipeline Basics with GitHub Actions",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "build": "echo 'Build step: validating source files...' && node -e \"require('./src/index.js'); console.log('Build OK');\" "
+  },
+  "author": "DecodeLabs Intern",
+  "license": "MIT"
+}
